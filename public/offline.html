@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#6657d9" />
+    <title>Lingua — Offline</title>
+    <style>
+      :root {
+        --bg: #f6f7fb;
+        --surface: #ffffff;
+        --text: #22243a;
+        --muted: #6e7188;
+        --line: #e9eaf2;
+        --primary: #6657d9;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #11121a;
+          --surface: #1b1d29;
+          --text: #f0f1fa;
+          --muted: #a2a5ba;
+          --line: #303246;
+          --primary: #a69aff;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      .card {
+        width: min(100%, 420px);
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        padding: 26px;
+        box-shadow: 0 12px 36px rgba(34, 32, 78, 0.08);
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(102, 87, 217, 0.12);
+        color: var(--primary);
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 14px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 24px;
+        letter-spacing: -0.5px;
+      }
+      p {
+        margin: 0 0 16px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      ul {
+        margin: 0 0 20px;
+        padding-left: 18px;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.7;
+      }
+      button {
+        width: 100%;
+        min-height: 46px;
+        border: 0;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #8274f4, #5d4bcf);
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="badge">Offline rejim</div>
+      <h1>Internet aloqasi yo‘q</h1>
+      <p>Hozir qurilmangiz tarmoqqa ulanmagan. Asosiy sahifa keshdan yuklana olmaganda ushbu zaxira sahifa ko‘rsatiladi.</p>
+      <ul>
+        <li>Saqlangan so‘zlar, yodlash kartochkalari, vazifalar va konspekt offline ishlaydi.</li>
+        <li>AI ustoz bilan suhbatlashish uchun internet aloqasi talab qilinadi.</li>
+      </ul>
+      <button type="button" onclick="window.location.reload()">Qayta urinish</button>
+    </main>
+  </body>
+</html>
